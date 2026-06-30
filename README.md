@@ -1,0 +1,2 @@
+# Human_Activity_Recognition_-ML_Model
+Human_Activity_Recognition_ ML_Model
